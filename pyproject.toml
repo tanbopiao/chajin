@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chajin"
+version = "0.1.0"
+description = "察今 chajin — 单文件 ORM 静态透镜（Django/SQLAlchemy）：纯标准库查源、溯源与校验（轻量化复刻 FROWNINGdev/orm-lens，MIT）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["orm", "django", "sqlalchemy", "lens", "mcp", "lightweight-replication"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/tanbopiao/chajin"
+Upstream = "https://github.com/FROWNINGdev/orm-lens"
+
+[tool.setuptools]
+py-modules = ["chajin"]
