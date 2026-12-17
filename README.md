@@ -1,4 +1,4 @@
-# 察今 chajin
+<!-- mcp-name: io.github.tanbopiao/chajin -->
 
 > 察己则可以知人，察今则可以知古。——《吕氏春秋·察今》
 
