@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "chajin"
-version = "0.1.0"
+version = "0.1.1"
 description = "察今 chajin — 单文件 ORM 静态透镜（Django/SQLAlchemy）：纯标准库查源、溯源与校验（轻量化复刻 FROWNINGdev/orm-lens，MIT）"
 readme = "README.md"
 requires-python = ">=3.9"
