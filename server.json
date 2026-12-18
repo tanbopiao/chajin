@@ -1,15 +1,15 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tanbopiao/chajin",
-  "description": "Chajin — single-file ORM static lens for Django/SQLAlchemy: pure stdlib source tracing, provenance and validation (lightweight replication of FROWNINGdev/orm-lens, MIT).",
+  "description": "Chajin — single-file ORM static lens for Django/SQLAlchemy: pure stdlib source tracing, provenanc...",
   "title": "察今 chajin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/tanbopiao/chajin",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "chajin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       }
