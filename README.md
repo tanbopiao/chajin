@@ -53,6 +53,15 @@ chajin.migration_risk("/path/to/project")         # 迁移风险
 chajin.nplusone(idx, "/path/to/project")          # N+1 嫌疑
 ```
 
+## Agent 一键接入
+
+```bash
+pip install chajin
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## 方法论来源（理念致谢）
 
 本项目的**功能思路**参考上游 [FROWNINGdev/orm-lens](https://github.com/FROWNINGdev/orm-lens)（MIT，原 django-orm-lens）：为 Django 与 SQLAlchemy 提供不启动应用的静态模型洞察，并以 MCP 服务面向 AI 智能体。

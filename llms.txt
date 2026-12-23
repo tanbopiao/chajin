@@ -1,0 +1,13 @@
+# chajin
+
+> 察今 chajin——察己则可以知人，察今则可以知古。538 行纯标准库，零依赖，峰值内存个位数 MB。功能思路参考 FROWNINGdev/orm-lens（MIT），独立重写无代码血缘。
+
+## 产品
+
+- chajin: 单文件 ORM 静态透镜：不启动应用、不连数据库，纯 ast 静态解析 Django/SQLAlchemy 项目的模型全貌——字段、关系图、迁移风险、N+1 循环嫌疑。
+
+## 文档
+
+- [README](README.md): 完整介绍与用法
+- [Agent 自装手册](docs/agent-setup.md): 环境确认 → 安装 → 验证 → MCP 接入 → 自检 → 常见问题
+- [证据包](docs/EVIDENCE.md): 声称即对账表与一键复现
